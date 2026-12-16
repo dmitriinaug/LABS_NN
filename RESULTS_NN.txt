@@ -1,0 +1,5 @@
+lab 2, f1 = 0.6308 (word2vec) 
+lab 3, f1 = 0.7755 (ARIMA ETS LOGREG) 
+lab 4, RMSE = 7.7965, лучше чем в первой lab1 RMSE = 10.6
+lab 5, f1 = 0.993711
+lab 6, MAE = 13.1730
